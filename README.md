@@ -28,13 +28,10 @@ docker run --rm -p 8000:8000 flask-starter
 
 1. Click **Use this template** on GitHub to get your own copy of this repo.
 2. Add your routes in `app.py` and your packages in `requirements.txt`.
-3. Push. The **Build image** workflow publishes your image to
-   `ghcr.io/<your-account>/<your-repo>` (`<VERSION>` from the `VERSION` file, plus
-   `<VERSION>-<commit>`).
-4. On GitHub, open the package's settings and make it public (or keep it private and give
-   StackBlaze credentials for it).
-5. In StackBlaze, add a service from that Docker image. The app listens on `PORT`
-   (default `8000`) and answers health checks on `/health`.
+3. Push to GitHub.
+4. In StackBlaze, add a service from your GitHub repository. StackBlaze builds it from the
+   `Dockerfile`, and every push redeploys it. The app listens on `PORT` (default `8000`) and
+   answers health checks on `/health`.
 
 ## Configuration
 
